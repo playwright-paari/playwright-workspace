@@ -32,7 +32,7 @@ export default defineConfig({
     trace: 'on-first-retry',
 
     //video: 'on',
-    //screenshot: 'on',
+    screenshot: 'on',
   },
 
   /* Configure projects for major browsers */
